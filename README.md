@@ -13,14 +13,15 @@
 
 ## 安装
 
-在 [版本列表](https://github.com/Zurich-Dujie/LaoWuPet/releases) 查看已公开的版本。若列表为空，说明还没有公开发布的安装包。
+运行前请退出系统托盘中的旧版桌宠。两种版本任选其一。
 
-1. 在对应版本的 Assets 中下载 **LaoWuPet-Windows-x64.zip** 和 **SHA256SUMS.txt**。
-2. 在下载目录打开 PowerShell，运行 `Get-FileHash .\LaoWuPet-Windows-x64.zip`，核对 SHA-256。
-3. 退出正在运行的桌宠，将压缩包完整解压到独立文件夹。保留同目录的 WebView2Loader.dll，运行 老吴桌宠.exe。程序未做商业代码签名，依赖 Microsoft Edge WebView2 运行时。
+- **[下载 EXE 安装包](https://github.com/Zurich-Dujie/LaoWuPet/releases/latest/download/LaoWuPet-Windows-x64-Setup.exe)**。运行安装向导，选择安装目录。「创建桌面快捷方式」默认勾选，可以取消。开始菜单始终保留启动入口。升级时选择原安装目录，保留已有设置。
+- **[下载 ZIP 免安装版](https://github.com/Zurich-Dujie/LaoWuPet/releases/latest/download/LaoWuPet-Windows-x64.zip)**。解压整个文件夹，保留同目录的 WebView2Loader.dll，运行老吴桌宠.exe。
+
+程序未做商业代码签名，依赖 Microsoft Edge WebView2 运行时。可用 PowerShell 的 Get-FileHash 命令核对[校验文件](https://github.com/Zurich-Dujie/LaoWuPet/releases/latest/download/SHA256SUMS.txt)。
 
 ## 更新与反馈
 
-设置中的「关于 → 检查更新」会查询本仓库的最新公开版本。发现新版后，请手动下载并解压。修改版的赞赏页收款人为 Zurich，赞赏自愿，不影响功能。
+设置中的「关于 → 检查更新」会查询本仓库的最新公开版本。发现新版后，请下载并安装新版，或解压新的免安装包。修改版的赞赏页收款人为 Zurich，赞赏自愿，不影响功能。
 
 可通过 [Issues](https://github.com/Zurich-Dujie/LaoWuPet/issues) 反馈问题，请附上 Windows 版本、软件版本及复现步骤，避免上传隐私信息。
